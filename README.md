@@ -31,7 +31,7 @@ make -C /lib/modules/$(uname -r)/build M=$(pwd) modules
 Load the driver with optional parameters:
 ```bash
 # MW_ORDER controls the number of memory windows (1 << MW_ORDER). Default is 3 (8 windows).
-# RID specifies an additional whitelisted Requester ID (e.g. 0x0100 for BDF 01:00.0) (option)
+# RID specifies an additional whitelisted Requester ID (e.g. 0x0100 for BDF 01:00.0)
 sudo insmod ntb_hw_diodes.ko
 ```
 
